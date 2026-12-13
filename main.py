@@ -11,9 +11,10 @@ and first-pass clarity inside the 120-character gate.
 import os
 from pathlib import Path
 
+# Two beats: the promotion, then breakage rebranded as architecture.
 LINE = (
-    "I promoted my AI coworker to senior: now it breaks "
-    "production and calls it architecture."
+    "I promoted my AI coworker to senior: now it breaks production "
+    "and calls it architecture."
 )
 
 
